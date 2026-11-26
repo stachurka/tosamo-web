@@ -13,27 +13,26 @@
 | `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `icon-*.png`, `site.webmanifest` | ikony |
 | `logo.png` | logo pro Google (strukturovaná data) |
 | `fonts/` | Urbanist (variabilní, latin + latin-ext pro češtinu), licence OFL |
-| `CNAME` | doména pro GitHub Pages |
-| `_headers` | cache pro Cloudflare Pages nebo Netlify (GitHub Pages ho ignoruje) |
+| `_headers` | cache pro Cloudflare Pages |
 
-## Nasazení (doporučeno: GitHub Pages)
+## Nasazení: Cloudflare Pages
 
-1. Na GitHubu vytvoř repozitář (třeba `tosamo-web`) a nahraj do něj obsah téhle složky (ne složku samotnou).
-2. Settings → Pages → Source: *Deploy from a branch*, větev `main`, složka `/ (root)`.
-3. U registrátora domény tosamo.eu nastav DNS:
-   - 4× záznam `A` pro `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
-   - `CNAME` pro `www` → `<tvuj-github-login>.github.io`
-4. Settings → Pages: zkontroluj Custom domain `tosamo.eu` a zapni **Enforce HTTPS**.
+Web běží na Cloudflare Pages napojeném na tenhle repozitář. Každý `git push` do větve `main` ho sám aktualizuje.
 
-Alternativa: Cloudflare Pages (zdarma, rychlejší CDN v Česku, `_headers` funguje), stačí připojit stejný repozitář.
+- Framework preset: **None**, build command prázdný, output directory `/`.
+- Doména tosamo.eu má nameservery u Cloudflare; www.tosamo.eu se přesměrovává na tosamo.eu.
+- `_headers` nastavuje cache pro fonty a obrázky.
+
+Až přijde kompletní web v Astru, stačí v nastavení projektu změnit preset na **Astro** (build `npm run build`, output `dist`).
 
 ## Po spuštění (SEO)
 
 1. **Google Search Console**: přidej doménu tosamo.eu, ověř přes DNS a odešli `https://tosamo.eu/sitemap.xml`.
 2. **Bing Webmaster Tools**: import ze Search Console jedním klikem (Bing pohání i ChatGPT a Copilot vyhledávání).
 3. **Seznam Webmaster** (webmaster.seznam.cz): v Česku pořád důležitý, přidej web a sitemapu.
-4. **Firemní profil na Googlu**: jakmile budete mít kontakt, kvůli „Praha“ a „Kladno“.
-5. Otestuj: pagespeed.web.dev, search.google.com/test/rich-results a náhled sdílení (developers.facebook.com/tools/debug).
+4. **Cloudflare Web Analytics**: zapni v projektu (bez cookies, nic do kódu).
+5. **Firemní profil na Googlu**: jakmile budete mít kontakt, kvůli „Praha“ a „Kladno“.
+6. Otestuj: pagespeed.web.dev, search.google.com/test/rich-results a náhled sdílení (developers.facebook.com/tools/debug).
 
 ## Až se něco změní
 
