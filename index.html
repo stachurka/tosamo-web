@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>To samo – weby, rezervace a administrativa pro fyzio, maséry a trenéry</title>
+<meta name="description" content="Weby, online rezervace, připomínky termínů, karty klientů a permanentky pro fyzioterapeuty, maséry, osobní trenéry a lektory jógy. Nastavíme ti to jednou a pak to běží samo. Brzy spouštíme.">
+<link rel="canonical" href="https://tosamo.eu/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#1F3A32">
+<meta name="color-scheme" content="dark">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="To samo">
+<meta property="og:url" content="https://tosamo.eu/">
+<meta property="og:title" content="To samo – víc času na klienty. I na sebe.">
+<meta property="og:description" content="Weby, rezervace, připomínky, karty klientů a permanentky pro fyzio, maséry a trenéry. Nastavíme to jednou a pak to běží samo. Brzy spouštíme.">
+<meta property="og:image" content="https://tosamo.eu/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo To samo a slogan Víc času na klienty. I na sebe.">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<link rel="preload" href="/fonts/urbanist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/urbanist-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://tosamo.eu/#organizace",
+      "name": "To samo",
+      "url": "https://tosamo.eu/",
+      "logo": "https://tosamo.eu/logo.png",
+      "slogan": "Ať to jde samo. Tobě i tvému podnikání.",
+      "description": "Děláme weby a nastavujeme online rezervace, připomínky termínů, karty klientů a permanentky pro fyzioterapeuty, maséry, osobní trenéry a lektory, kteří podnikají sami.",
+      "founder": [
+        {"@type": "Person", "name": "Karolína Stachura"},
+        {"@type": "Person", "name": "Kateřina Podpěrová"}
+      ],
+      "areaServed": [
+        {"@type": "Country", "name": "Česko"},
+        {"@type": "City", "name": "Praha"},
+        {"@type": "City", "name": "Kladno"}
+      ],
+      "knowsLanguage": "cs"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://tosamo.eu/#web",
+      "url": "https://tosamo.eu/",
+      "name": "To samo",
+      "inLanguage": "cs-CZ",
+      "publisher": {"@id": "https://tosamo.eu/#organizace"}
+    }
+  ]
+}
+</script>
+
+<style>
+@font-face{font-family:Urbanist;font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/urbanist-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Urbanist;font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/urbanist-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{
+  --lesni:#1F3A32;--noc:#162A24;--modra:#12355B;--salvej:#A9BFA8;--okr:#D9A23F;
+  --zare-zelena:#2E5346;--svetla:#F3F5F0;--mata:#DCE6DA;
+  --sklo:rgba(243,245,240,.10);--sklo-okraj:rgba(243,245,240,.28);--sklo-plne:#344D45;
+  --mezera-1:8px;--mezera-2:16px;--mezera-3:24px;--mezera-4:40px;--mezera-5:56px;
+  --radius-sm:8px;--radius-md:16px;--radius-lg:24px;--radius-pill:999px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;
+  font-family:Urbanist,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.6;
+  color:var(--svetla);background-color:var(--lesni);
+}
+/* Záře: kruhové světelné skvrny u okrajů, bez filtrů (rychlé i na slabých telefonech) */
+body::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(circle at 88% 4%,rgba(217,162,63,.55) 0,rgba(217,162,63,0) 14rem),
+    radial-gradient(circle at 78% 18%,#12355B 0,rgba(18,53,91,0) 34rem),
+    radial-gradient(circle at 100% 92%,rgba(169,191,168,.42) 0,rgba(169,191,168,0) 26rem),
+    radial-gradient(circle at 4% 100%,#2E5346 0,rgba(46,83,70,0) 30rem),
+    var(--lesni);
+}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--okr);outline-offset:3px;border-radius:4px}
+.skryte{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:var(--mezera-5) var(--mezera-3)}
+.karta{
+  width:100%;max-width:760px;padding:var(--mezera-5);
+  background:var(--sklo);border:1.5px solid var(--sklo-okraj);border-radius:var(--radius-lg);
+  -webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);
+}
+.logo{display:block;width:220px;height:auto;margin:0 0 var(--mezera-4)}
+.stitek{
+  display:inline-block;margin:0 0 var(--mezera-3);padding:6px 14px;border-radius:var(--radius-pill);
+  background:var(--okr);color:var(--lesni);font-size:12px;line-height:1.4;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+}
+h1{margin:0 0 var(--mezera-3);font-size:56px;line-height:1.05;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h1 .akcent{color:var(--okr)}
+.perex{margin:0 0 var(--mezera-2);font-size:20px;line-height:1.5;font-weight:500;color:var(--mata);max-width:36em}
+.text{margin:0 0 var(--mezera-4);color:var(--mata);max-width:38em}
+
+h2{margin:0 0 var(--mezera-2);font-size:12px;line-height:1.4;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--salvej)}
+.seznam{display:flex;flex-wrap:wrap;gap:var(--mezera-1);margin:0 0 var(--mezera-4);padding:0;list-style:none}
+.seznam li{
+  padding:8px 16px;border-radius:var(--radius-pill);border:1.5px solid var(--sklo-okraj);
+  background:var(--sklo);font-size:15px;line-height:1.3;font-weight:500;
+}
+.kroky{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--mezera-2);margin:0;padding:0;list-style:none}
+.kroky li{padding:var(--mezera-2) 20px;border-radius:var(--radius-md);background:var(--sklo);border:1.5px solid var(--sklo-okraj)}
+.kroky h3{margin:0 0 4px;font-size:18px;line-height:1.25;font-weight:700}
+.kroky p{margin:0;font-size:14px;line-height:1.5;color:var(--mata)}
+
+footer{padding:var(--mezera-3);text-align:center;font-size:13px;line-height:1.5;font-weight:500;color:var(--mata)}
+footer p{margin:0}
+
+@media (max-width:720px){
+  main{padding:var(--mezera-3) var(--mezera-2)}
+  .karta{padding:var(--mezera-4) var(--mezera-3)}
+  .logo{width:180px;margin-bottom:var(--mezera-3)}
+  h1{font-size:40px}
+  .perex{font-size:18px}
+  .kroky{grid-template-columns:1fr}
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .karta{background:var(--sklo-plne)}
+}
+</style>
+</head>
+<body>
+<main>
+  <article class="karta">
+    <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 519 88" width="220" height="37" role="img" aria-labelledby="logo-t"><title id="logo-t">To samo</title><circle cx="44" cy="44" r="40" fill="#A9BFA8"/><circle cx="88" cy="44" r="40" fill="#F3F5F0"/><path fill="#D9A23F" d="M66 10.6 A40 40 0 0 1 66 77.4 A40 40 0 0 1 66 10.6 Z"/><path fill="#F3F5F0" transform="translate(156.44 76.68) scale(0.05075)" d="M664.149-724.004H483.797L483.647 0H207.651L207.801-724.004H70.15V-1000H207.801L207.651-1314H483.647L483.797-1000H664.149ZM1244 26Q1106 26 992.5-45Q879-116 811.5-235.5Q744-355 744-500Q744-610 783-705.5Q822-801 890.5-873.5Q959-946 1050-987Q1141-1028 1244-1028Q1382-1028 1495.5-957Q1609-886 1676.5-766Q1744-646 1744-500Q1744-391 1705-296Q1666-201 1597.5-128.5Q1529-56 1438.5-15Q1348 26 1244 26ZM1244-249.996Q1307.751-249.996 1358.652-284.372Q1409.553-318.747 1438.778-375.723Q1468.004-432.699 1468.004-500Q1468.004-569.301 1437.428-626.777Q1406.853-684.253 1355.952-718.128Q1305.051-752.004 1244-752.004Q1181.099-752.004 1130.198-717.203Q1079.297-682.403 1049.647-625.002Q1019.996-567.601 1019.996-500Q1019.996-429.399 1050.722-372.923Q1081.447-316.447 1132.423-283.222Q1183.399-249.996 1244-249.996ZM2615.151 18.15Q2538.25 11.9 2467.05-14.4Q2395.85-40.7 2340.4-86.15Q2284.95-131.6 2254-196L2486.347-295.599Q2497.247-280.398 2519.073-261.498Q2540.898-242.597 2572.674-228.622Q2604.45-214.647 2645.85-214.647Q2677.101-214.647 2705.877-222.322Q2734.652-229.998 2752.853-247.523Q2771.053-265.049 2771.053-293.949Q2771.053-326 2748.228-343.05Q2725.402-360.101 2692.502-368.401Q2659.601-376.701 2629.65-382.652Q2538.1-398.902 2456.675-440.277Q2375.25-481.652 2324.225-548.051Q2273.2-614.451 2273.2-705.551Q2273.2-806.751 2325.975-880.475Q2378.75-954.2 2463.95-994.1Q2549.15-1034 2647.55-1034Q2765.3-1034 2864.95-985.25Q2964.6-936.5 3025.75-846.8L2808.203-717.752Q2795.302-736.652 2774.577-754.328Q2753.851-772.003 2727.301-784.328Q2700.75-796.653 2671-799.353Q2631.649-802.053 2600.023-794.453Q2568.397-786.852 2549.772-767.127Q2531.147-747.401 2531.147-712.801Q2531.147-679.9 2559.897-664.575Q2588.647-649.249 2626.872-641.524Q2665.098-633.799 2694.449-624.398Q2781.199-596.248 2857.799-552.449Q2934.399-508.649 2981.274-445.999Q3028.15-383.349 3025.45-297.649Q3025.45-199.15 2966.35-124.5Q2907.25-49.85 2813.6-11.375Q2719.95 27.1 2615.151 18.15ZM3889.603-1000H4165.599V0H3888.753L3876.103-104.402Q3837.302-45.951 3776.077-9.976Q3714.851 26 3632.8 26Q3521.1 26 3423.825-15.925Q3326.55-57.85 3252.7-132.125Q3178.85-206.4 3137.425-303.675Q3096-400.95 3096-512.65Q3096-619.8 3135.225-713.1Q3174.45-806.4 3245.1-877.125Q3315.75-947.85 3408.55-987.925Q3501.35-1028 3607.65-1028Q3699.501-1028 3773.377-988.899Q3847.252-949.799 3902.252-890.348ZM3625.55-239.196Q3694.301-239.196 3749.202-274.272Q3804.102-309.347 3835.828-368.598Q3867.553-427.849 3867.553-500Q3867.553-572.601 3835.753-631.777Q3803.952-690.953 3749.052-725.953Q3694.151-760.954 3625.55-760.954Q3556.949-760.954 3500.898-725.878Q3444.847-690.803 3412.047-631.552Q3379.246-572.301 3379.246-500Q3379.246-427.549 3412.697-368.373Q3446.147-309.197 3502.198-274.197Q3558.249-239.196 3625.55-239.196ZM4326 0V-1000H4601.996V-925.748Q4652.596-973.699 4719.597-1000.849Q4786.597-1028 4861.948-1028Q4963.898-1028 5049.398-981Q5134.899-934 5187.049-855.599Q5240.049-934 5324.974-981Q5409.899-1028 5511-1028Q5619.75-1028 5708.5-975.125Q5797.25-922.25 5850.125-833.5Q5903-744.75 5903-636V0H5627.004V-559.951Q5627.004-611.902 5601.604-654.402Q5576.203-696.903 5534.077-722.679Q5491.952-748.454 5440.001-748.454Q5388.05-748.454 5345.5-723.129Q5302.949-697.803 5277.548-655.378Q5252.148-612.952 5252.148-559.951V0H4976.152V-559.951Q4976.152-612.952 4951.177-655.378Q4926.201-697.803 4883.576-723.129Q4840.95-748.454 4788.999-748.454Q4738.048-748.454 4695.423-722.679Q4652.797-696.903 4627.396-654.402Q4601.996-611.902 4601.996-559.951V0ZM6503 26Q6365 26 6251.5-45Q6138-116 6070.5-235.5Q6003-355 6003-500Q6003-610 6042-705.5Q6081-801 6149.5-873.5Q6218-946 6309-987Q6400-1028 6503-1028Q6641-1028 6754.5-957Q6868-886 6935.5-766Q7003-646 7003-500Q7003-391 6964-296Q6925-201 6856.5-128.5Q6788-56 6697.5-15Q6607 26 6503 26ZM6503-249.996Q6566.751-249.996 6617.652-284.372Q6668.553-318.747 6697.778-375.723Q6727.004-432.699 6727.004-500Q6727.004-569.301 6696.428-626.777Q6665.853-684.253 6614.952-718.128Q6564.051-752.004 6503-752.004Q6440.099-752.004 6389.198-717.203Q6338.297-682.403 6308.647-625.002Q6278.996-567.601 6278.996-500Q6278.996-429.399 6309.722-372.923Q6340.447-316.447 6391.423-283.222Q6442.399-249.996 6503-249.996Z"/></svg>
+
+    <p class="stitek">Připravujeme</p>
+    <h1>Víc času na klienty. <span class="akcent">I&nbsp;na sebe.</span></h1>
+    <p class="perex">Pomáháme fyzioterapeutům, masérům, trenérům a&nbsp;lektorům, kteří podnikají sami, zbavit se administrativy. Nastavíme ti to jednou a&nbsp;pak to běží samo.</p>
+    <p class="text">Jednoduchý web, online rezervace, připomínky termínů, karty klientů a&nbsp;permanentky. S&nbsp;nástroji, které jsou zdarma nebo skoro zdarma. Osobně v&nbsp;Praze a&nbsp;na Kladně, online po celém Česku. Náš vlastní web právě dokončujeme.</p>
+
+    <h2>Pro koho to je</h2>
+    <ul class="seznam">
+      <li>Fyzioterapeuti a&nbsp;fyzioterapeutky</li>
+      <li>Maséři a&nbsp;masérky</li>
+      <li>Osobní trenéři</li>
+      <li>Lektoři jógy a&nbsp;pilates</li>
+      <li>Výživoví poradci</li>
+    </ul>
+
+    <h2>Co pro tebe uděláme</h2>
+    <ul class="kroky">
+      <li><h3>Web</h3><p>Rychlý web, na kterém tě klienti najdou.</p></li>
+      <li><h3>Online rezervace</h3><p>Klient si termín zarezervuje sám.</p></li>
+      <li><h3>Připomínky</h3><p>Klientovi odejde připomínka sama.</p></li>
+      <li><h3>Karty a&nbsp;permanentky</h3><p>Víš, kolik komu zbývá vstupů.</p></li>
+    </ul>
+  </article>
+</main>
+<footer>
+  <p>© 2026 To samo · Karolína Stachura a&nbsp;Kateřina Podpěrová · Praha a&nbsp;Kladno · <a href="https://tosamo.eu/">tosamo.eu</a></p>
+</footer>
+</body>
+</html>
